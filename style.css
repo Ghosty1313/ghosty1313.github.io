@@ -1,0 +1,51 @@
+body{
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.grey{
+  background-color: lightgray;
+}
+.blue{
+  background-color: #d1ddff;
+}
+.fav-color{
+  color:#CCFF00;
+  background-color: black;
+  text-shadow: 0 0 10px #CCFF00;
+}
+.cool{
+  display: flex;
+  font-weight: bolder;
+  color: red;
+  background-color: black;
+  text-shadow: 0 0 10px red;
+  padding: 4px;
+}
+
+.container{
+  float: left;
+  width: 100%;
+  max-width: 400px;
+  margin: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px solid black;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.centered{
+  text-align: center;
+}
+a{
+  color: black;
+  font-weight: bold;
+}
+h1{
+  font-weight: bold;
+}
