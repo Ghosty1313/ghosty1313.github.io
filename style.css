@@ -16,6 +16,7 @@ body{
 .cool{
   display: flex;
   font-weight: bolder;
+  align:left;
   color: red;
   background-color: black;
   text-shadow: 0 0 10px red;
@@ -32,10 +33,10 @@ body{
   border: 1px solid black;
 }
 
-img{
-  max-width: 100%;
-  height: auto;
-  display: block;
+.little_guy{
+  width: 250px;
+  float: left;
+  margin: 10px;
 }
 
 
@@ -48,4 +49,17 @@ a{
 }
 h1{
   font-weight: bold;
+}
+
+.different{
+  background-color: #dff5d0;
+  text-align: center;
+  padding: 10px;
+  font-weight:bold;
+}
+
+.star{
+  text-overflow: clip;
+  height: 50px;
+  padding:0;
 }
