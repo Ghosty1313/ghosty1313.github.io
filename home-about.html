@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Home</title>
+</head>
+
+<body class="blue">
+  <header>
+    <h1 class="centered"> About Me</h1>
+    <hr>
+  </header>
+  <main>
+    <section>
+      <h2> Basic Information </h2>
+      <ul>
+        <li>Full Name: Abigail O'Bryan</li>
+        <li>Nickname: Abbie</li>
+        <li>Age: 19</li>
+        <li>Ethnicity: White</li>
+        <li>Hair Color: Dirty Blonde (More brown now)</li>
+        <li>Eye color: Grey Blue</li>
+        <li>Height: 5'10</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Fun Facts</h2>
+      <ol>
+        <li> My dad is in the military</li>
+        <li> I have lived in 6 different states <ul>
+            <li>Kansas</li>
+            <li>Texas</li>
+            <li>California</li>
+            <li>Tennessee</li>
+            <li>Kentucky</li>
+            <li>Hawaii</li>
+          </ul>
+        </li>
+        <li> I have both a really good and awful memory depending on content</li>
+        <li> I am awful at spelling</li>
+        <li> My favorite color switches a lot but right now it is a <span class="fav-color">neon green</span></li>
+      </ol>
+    </section>
+    
+      
+      <form>
+        <label id="labelGuy">Whats your favorite color? <input type="color" id="favcolor" name="yourFav">
+        </label>
+        <button type="button" id="submit"> Submit</button>
+      </form>
+      <p id="shhh"></p>
+
+  </main>
+  <nav aria-label="Main Navigation">
+    <hr>
+    <a href="interests.html"> Interests </a>
+    <br>
+    <a href="resume.html"> Resume </a>
+  </nav>
+  <script>
+    var colorPicker = document.getElementById("favcolor");
+    var submitbutton = document.getElementById("submit");
+    var colorChange = document.getElementById("labelGuy");
+    submitbutton.addEventListener("click", function() {
+      colorChange.style.backgroundColor = colorPicker.value;
+      var answer = document.getElementById("shhh");
+      answer.textContent = "Great Choice!!"
+    });
+  </script>
+</body>
+
+</html>
