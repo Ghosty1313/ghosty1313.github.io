@@ -13,17 +13,33 @@
     <hr>
   </header>
   <main>
-    <section>
+    <section class="different">
+      
+      <div class="star" id="star">
+        <svg viewbox="0 -30 1000 300" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="150,20 170,80 230,80 185,120 205,180 150,150 95,180 115,120 70,80 130,80" fill="black" stroke-width="5" stroke="black">
+        </svg>
+      </div>
+        <script>
+          var star = document.getElementById("star");
+          var polygon = star.querySelector("polygon");
+          star.addEventListener("click", function(){
+            if (polygon.getAttribute("fill")=== "black"){
+              polygon.setAttribute("fill","gold");
+            } else {
+              polygon.setAttribute("fill","black");
+            }
+          })
+        </script>
       <h2> Basic Information </h2>
-      <ul>
-        <li>Full Name: Abigail O'Bryan</li>
-        <li>Nickname: Abbie</li>
-        <li>Age: 19</li>
-        <li>Ethnicity: White</li>
-        <li>Hair Color: Dirty Blonde (More brown now)</li>
-        <li>Eye color: Grey Blue</li>
-        <li>Height: 5'10</li>
-      </ul>
+        <p>Full Name: Abigail O'Bryan</p>
+        <p>Nickname: Abbie</p>
+        <p>Age: 19</p>
+        <p>Ethnicity: White</p>
+        <p>Hair Color: Dirty Blonde (More brown now)</p>
+        <p>Eye color: Grey Blue</p>
+        <p>Height: 5'10</p>
+      
     </section>
     <section>
       <h2>Fun Facts</h2>
@@ -69,6 +85,7 @@
       answer.textContent = "Great Choice!!"
     });
   </script>
+  <p>There is a secret on this page click around till you find it... shhhhh</p>
 </body>
 
 </html>
